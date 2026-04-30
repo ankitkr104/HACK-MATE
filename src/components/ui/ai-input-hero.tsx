@@ -88,7 +88,7 @@ export function HeroWave({
     const displayedSuggestions = showAllSuggestions ? filteredSuggestions : filteredSuggestions.slice(0, 4);
 
     return (
-        <div className="relative min-h-screen flex flex-col overflow-hidden bg-white text-gray-900 selection:bg-gray-900 selection:text-white font-sans">
+        <div className="relative min-h-screen flex flex-col bg-white text-gray-900 selection:bg-gray-900 selection:text-white font-sans">
             
             {/* Animated Background Elements */}
             <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
